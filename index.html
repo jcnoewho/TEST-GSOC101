@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>hello there! Lets get you started</h1>
+    <audio
+      src="resources/Audio/Tame Impala - Let It Happen.flac"
+      loop
+      preload="auto"
+      autoplay
+      controls
+    ></audio>
+    <div class="form-container">
+      <form>
+        <table>
+          <tr>
+            <td><label for="fname">First name:</label></td>
+            <td><input type="text" id="fname" name="fname" /></td>
+          </tr>
+          <tr>
+            <td><label for="lname">Last name:</label></td>
+            <td>
+              <input type="text" id="lname" name="lname" maxlength="10" />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pass">Password:</label></td>
+            <td>
+              <input type="password" id="pass" name="pass" maxlength="8" />
+            </td>
+          </tr>
+          <tr>
+            <td><input type="submit" value="Submit" class="submit-btn" /></td>
+          </tr>
+        </table>
+      </form>
+      <hr />
+      <p class="or">or</p>
+      <div class="alt-btn">
+        <a href="https://myaccount.google.com/" target="_blank"
+          ><button class="alt">Sign in with Google</button></a
+        ><br />
+        <a href="https://www.facebook.com/login/" target="_blank"
+          ><button class="alt">Sign in with Facebook</button></a
+        ><br />
+        <a href="https://support.apple.com/en-in/111001" target="_blank"
+          ><button class="alt">Sign in with Apple</button></a
+        ><br />
+        <a href="mailto:jcnoe.who@gmail.com" target="_blank"
+          ><button class="alt">Contact me</button></a
+        >
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif; /* Sets the font to Arial or falls back to any sans-serif font */
+    background-image: url("/resources/Images/zoha-gohar-tJQlnPt1YuQ-unsplash.jpg"); /* Sets the background image */
+    background-size: cover; /* Ensures the background image covers the entire viewport */
+    color: #fff; /* Sets the text color to white */
+    text-align: center; /* Centers all text elements */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+}
+
+/* Heading styles */
+h1 {
+    margin-top: 50px; /* Adds space above the heading */
+    font-size: 32px; /* Sets the font size */
+}
+
+/* Audio element spacing */
+audio {
+    margin: 20px 0; /* Adds vertical margin above and below the audio element */
+}
+
+/* Form container styles */
+.form-container {
+    background: rgba(255, 255, 255, 0.1); /* Sets a semi-transparent white background */
+    backdrop-filter: blur(8px); /* Applies a blur effect to the background */
+    padding: 30px; /* Adds padding inside the container */
+    border-radius: 10px; /* Rounds the corners */
+    width: 300px; /* Sets the container width */
+    margin: 20px auto; /* Centers the container horizontally with 20px top margin */
+    margin-top: 100px; /* Adds additional space above the container */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Adds a soft shadow around the container */
+}
+
+/* Form styles */
+form {
+    display: flex; /* Uses flexbox for layout */
+    flex-direction: column; /* Arranges children in a vertical column */
+    gap: 10px; /* Adds spacing between form elements */
+}
+
+/* Label styles */
+label {
+    font-size: 14px; /* Sets the font size */
+    font-weight: bold; /* Makes text bold */
+    display: block; /* Ensures labels appear on separate lines */
+    margin-bottom: 5px; /* Adds space below labels */
+    text-align: left; /* Aligns text to the left */
+}
+
+/* Input field styles */
+input[type="text"],
+input[type="password"] {
+    width: 100%; /* Makes input fields full width of container */
+    padding: 8px; /* Adds padding inside input fields */
+    margin: 2px; /* Adds slight margin around inputs */
+    border: 1px; /* Sets border (should specify style and color) */
+    border-radius: 5px; /* Rounds the corners */
+    outline: none; /* Removes default focus outline */
+    font-size: 14px; /* Sets the font size */
+    transition: 0.3s; /* Smooth transition for interactive effects */
+}
+
+/* Focus effect for input fields */
+input[type="text"]:focus,
+input[type="password"]:focus {
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.4); /* Adds a soft glow effect on focus */
+}
+
+/* Submit button styles */
+.submit-btn {
+    width: 100%; /* Makes button full width */
+    padding: 10px; /* Adds padding inside button */
+    background: red; /* Sets background color */
+    color: white; /* Sets text color */
+    border: none; /* Removes border */
+    border-radius: 5px; /* Rounds the corners */
+    font-size: 16px; /* Sets font size */
+    cursor: pointer; /* Changes cursor to pointer on hover */
+    transition: 0.3s; /* Smooth transition effect */
+}
+
+/* Hover effect for submit button */
+.submit-btn:hover {
+    background: #45a049; /* Changes background color on hover */
+}
+
+/* 'Or' separator styles */
+.or {
+    font-size: 20px; /* Sets font size */
+    font-weight: bold; /* Makes text bold */
+    margin: 10px 0; /* Adds vertical spacing */
+}
+
+/* Alternative login button container */
+.alt-btn {
+    display: flex; /* Uses flexbox */
+    flex-direction: column; /* Stacks buttons vertically */
+    gap: 4px; /* Adds spacing between buttons */
+}
+
+/* Alternative login button styles */
+.alt {
+    width: 100%; /* Makes buttons full width */
+    padding: 10px; /* Adds padding */
+    border: none; /* Removes border */
+    border-radius: 5px; /* Rounds the corners */
+    font-size: 14px; /* Sets font size */
+    cursor: pointer; /* Changes cursor to pointer */
+    transition: 0.3s; /* Smooth transition */
+}
+
+/* Styling alternative login buttons by order */
+.alt-btn a:nth-of-type(1) button {
+    background: #db4437; /* Google red color */
+    color: white; /* White text color */
+}
+
+.alt-btn a:nth-of-type(2) button {
+    background: #3b5998; /* Facebook blue color */
+    color: white; /* White text color */
+}
+
+.alt-btn a:nth-of-type(3) button {
+    background: #000; /* Black background */
+    color: white; /* White text color */
+}
+
+.alt-btn a:nth-of-type(4) button {
+    background: violet; /* Violet background */
+    color: black; /* Black text color */
+}
+
+/* Hover effect for alternative buttons */
+.alt:hover {
+    opacity: 0.8; /* Reduces opacity on hover */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 400px) {
+    .form-container {
+        width: 90%; /* Reduces width to fit smaller screens */
+    }
+}
